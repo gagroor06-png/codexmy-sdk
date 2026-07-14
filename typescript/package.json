@@ -8,7 +8,7 @@
   "files": ["dist", "README.md"],
   "scripts": {"build": "tsc -p tsconfig.json", "test": "npm run build && node --test test/*.test.mjs", "prepack": "npm test"},
   "engines": {"node": ">=18"},
-  "repository": {"type": "git", "url": "https://github.com/vlad2010mishin2010/codexmy-sdk.git"},
+  "repository": {"type": "git", "url": "https://github.com/gagroor06-png/codexmy-sdk.git"},
   "homepage": "https://codexmy.shop",
   "license": "MIT",
   "devDependencies": {"typescript": "^5.8.3"}
