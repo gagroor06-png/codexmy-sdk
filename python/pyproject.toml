@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codexmy"
+version = "0.1.0"
+description = "Python client for the CodexMy OpenAI-compatible API"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [{name = "CodexMy"}]
+keywords = ["codexmy", "openai", "responses", "gpt", "claude", "gemini"]
+classifiers = ["Programming Language :: Python :: 3"]
+
+[project.urls]
+Homepage = "https://codexmy.shop"
+Documentation = "https://doc.codexmy.shop"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
